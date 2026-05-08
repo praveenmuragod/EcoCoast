@@ -1,10 +1,38 @@
-venv/
+# Python
 __pycache__/
-*.pyc
-.streamlit/secrets.toml
-.DS_Store
-*.log
-.env
+*.py[cod]
+*$py.class
+*.so
+.Python
 *.egg-info/
 .pytest_cache/
-.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Data files (optional - uncomment if you don't want to upload .npz)
+# data/*.npz
+
+# Logs
+*.log
+
+# Misc
+.cache/
+*.bak
