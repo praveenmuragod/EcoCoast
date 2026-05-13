@@ -1,38 +1,35 @@
-# Python
+# Python cache
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-.Python
-*.egg-info/
-.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
 
-# Virtual environments
+# Virtual environment
 venv/
 env/
 ENV/
 .venv/
+.env
 
-# IDE
+# IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS
+# OS files
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# Streamlit
+# Streamlit secrets
 .streamlit/secrets.toml
-
-# Data files (optional - uncomment if you don't want to upload .npz)
-# data/*.npz
 
 # Logs
 *.log
 
-# Misc
-.cache/
+# Temp files
 *.bak
+*.tmp
+.cache/
